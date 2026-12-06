@@ -77,7 +77,7 @@ body {
 .music-player__screen {
     background-color: var(--white);
     width: 70svw;
-    height: 75svh;
+    height: 80svh;
     border: var(--teal) 16px solid;
     display: grid;
     gap: 40px;
