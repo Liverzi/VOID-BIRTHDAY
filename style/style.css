@@ -76,13 +76,13 @@ body {
 }
 .music-player__screen {
     background-color: var(--white);
-    width: 65svw;
+    width: 70svw;
     height: 75svh;
     border: var(--teal) 16px solid;
     display: grid;
     gap: 40px;
     grid-template-columns: 1fr 1fr;
-    padding: 60px;
+    padding: 40px;
     position: relative;
 }
 .music-player__screen h3, .music-player__screen p {
@@ -95,12 +95,13 @@ body {
     cursor: pointer;
 }
 .current-playing__img {
-    width: 90%;
+    height: 60%;
     aspect-ratio: 1 / 1;
     background: url(img/vinyl.png);
     background-size: contain;
     background-position: 50% 50%;
     animation: vinyl 40s linear infinite ;
+    background-repeat: no-repeat;
 }
 @keyframes vinyl {
     0% { transform: rotate(0); }
@@ -189,8 +190,8 @@ body {
 .player__buttons button {
     background-color: transparent;
     border: none;
-    width: 48px;
-    height: 48px;
+    width: 5svh;
+    height: 5svh;
     cursor: pointer;
     background-size: contain;
     background-repeat: no-repeat;
